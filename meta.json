@@ -1,0 +1,25 @@
+{
+  "repo": "copy-ai-pro-desktop-windows-guide-setup",
+  "product": "Copy.ai Pro",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "copy-pro",
+    "copy-ai",
+    "copy-ai-windows",
+    "copywriting-ai",
+    "marketing-ai",
+    "content-ai",
+    "ai-desktop",
+    "llm-tools",
+    "windows-tools",
+    "desktop-package"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Copy.ai Pro Windows Setup",
+  "preview_image": "banner.png"
+}
